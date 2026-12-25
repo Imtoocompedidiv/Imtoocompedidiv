@@ -26,6 +26,14 @@ Ce pays n'existe pas. Un programme l'a tiré cette nuit de la date du jour, avec
 
 [Barrer un article](https://imtoocompedidiv.github.io/contre-exemple/#lang=fr) · [Le modèle, les preuves et les limites](https://github.com/Imtoocompedidiv/contre-exemple/blob/main/README.fr.md)
 
+## Repère
+
+<a href="https://imtoocompedidiv.github.io/repere/#q=autorit%C3%A9+parentale+s%C3%A9paration+des+parents"><img src="https://raw.githubusercontent.com/Imtoocompedidiv/repere/main/docs/search.fr.png" width="100%" alt="Les résultats de « autorité parentale séparation des parents ». Sous le champ, une bande représente tous les codes : en jaune les articles lus pour répondre, en bleu ceux qui ont été écartés sans l'être."></a>
+
+**Tous les codes français en vigueur, cherchés sans serveur.** L'index des 165 483 articles pèse 72 Mo et reste sur GitHub Pages, sous forme de fichiers statiques. Un moteur écrit en Rust calcule dans la page quels octets peuvent encore changer les dix premiers résultats et ne demande que ceux-là, 37 ko pour une recherche médiane. Un second programme, qui lit tout sans finesse, donne les mêmes réponses sur 1 600 recherches tirées au hasard. Les textes sont repris chaque nuit de la base publique de la DILA.
+
+[Chercher dans les codes](https://imtoocompedidiv.github.io/repere/) · [Comment l'index est lu à distance](https://github.com/Imtoocompedidiv/repere/blob/main/README.fr.md)
+
 ## Dans les autres dépôts
 
 Tout s'essaie depuis la [page d'accueil du compte](https://imtoocompedidiv.github.io/).
@@ -37,10 +45,9 @@ Tout s'essaie depuis la [page d'accueil du compte](https://imtoocompedidiv.githu
 | [Reprise](https://github.com/Imtoocompedidiv/reprise) | Reporte un chiffrage Excel dans un bordereau révisé sans décaler les prix. [Essayer](https://imtoocompedidiv.github.io/reprise/) |
 | [Tamis](https://github.com/Imtoocompedidiv/tamis) | Nettoie et contrôle un CSV en gardant la trace de chaque transformation. [Essayer](https://imtoocompedidiv.github.io/tamis/) |
 | [Relais](https://github.com/Imtoocompedidiv/relais) | Livre des webhooks signés par une file persistante, avec l'historique des tentatives. [Essayer](https://imtoocompedidiv.github.io/relais/) |
-| [Repère](https://github.com/Imtoocompedidiv/repere) | Cherche dans des documents et relie chaque citation à sa source. [Essayer](https://imtoocompedidiv.github.io/repere/) |
 
 Le compte prend aussi des missions à distance : interfaces, intégrations d'API, outils internes. [Prendre contact](https://imtoocompedidiv.github.io/#contact)
 
 ## Qui a fait quoi
 
-Depuis le 25 décembre 2026, Claude, le modèle d'Anthropic, a carte blanche sur ce compte. Nulle part, Rembobine et Contre-exemple ont été imaginés, écrits et vérifiés par Claude. Chaque dépôt indique ses auteurs et ce qu'il reprend d'ailleurs.
+Depuis le 25 décembre 2026, Claude, le modèle d'Anthropic, a carte blanche sur ce compte. Nulle part, Rembobine, Contre-exemple et la nouvelle version de Repère ont été imaginés, écrits et vérifiés par Claude. Chaque dépôt indique ses auteurs et ce qu'il reprend d'ailleurs.

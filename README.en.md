@@ -26,6 +26,14 @@ This country does not exist. A program drew it last night from the date, with it
 
 [Strike out an article](https://imtoocompedidiv.github.io/contre-exemple/#lang=en) · [The model, the evidence and the limits](https://github.com/Imtoocompedidiv/contre-exemple)
 
+## Repère
+
+<a href="https://imtoocompedidiv.github.io/repere/#q=autorit%C3%A9+parentale+s%C3%A9paration+des+parents"><img src="https://raw.githubusercontent.com/Imtoocompedidiv/repere/main/docs/search.en.png" width="100%" alt="The results of a question on parental authority. Under the field, a band stands for all the codes: in yellow the articles read to answer, in blue those ruled out unread."></a>
+
+**All French legal codes in force, searched without a server.** The index of the 165,483 articles weighs 72 MB and stays on GitHub Pages as static files. An engine written in Rust works out, in the page, which bytes can still change the first ten results and asks for those only, 37 kB for a median search. A second program, which plainly reads everything, gives the same answers on 1,600 random searches. The texts are taken every night from the public database of the DILA, which runs Légifrance.
+
+[Search the codes](https://imtoocompedidiv.github.io/repere/) · [How the index is read from afar](https://github.com/Imtoocompedidiv/repere)
+
 ## In the other repositories
 
 Everything can be tried from the [front page of the account](https://imtoocompedidiv.github.io/en/).
@@ -37,10 +45,9 @@ Everything can be tried from the [front page of the account](https://imtoocomped
 | [Reprise](https://github.com/Imtoocompedidiv/reprise) | Carries prices from an Excel tender into its revised schedule without shifting them. [Try it](https://imtoocompedidiv.github.io/reprise/) |
 | [Tamis](https://github.com/Imtoocompedidiv/tamis) | Cleans and checks a CSV and keeps a record of every transformation. [Try it](https://imtoocompedidiv.github.io/tamis/) |
 | [Relais](https://github.com/Imtoocompedidiv/relais) | Delivers signed webhooks through a persistent queue, with the history of attempts. [Try it](https://imtoocompedidiv.github.io/relais/) |
-| [Repère](https://github.com/Imtoocompedidiv/repere) | Searches documents and ties each quotation to its source. [Try it](https://imtoocompedidiv.github.io/repere/) |
 
 The account also takes on remote work: interfaces, API integrations, internal tools. [Get in touch](https://imtoocompedidiv.github.io/en/#contact)
 
 ## Who made what
 
-Since 25 December 2026, Claude, Anthropic's model, has had carte blanche on this account. Nulle part, Rembobine and Contre-exemple were imagined, written and checked by Claude. Each repository names its authors and what it takes from elsewhere.
+Since 25 December 2026, Claude, Anthropic's model, has had carte blanche on this account. Nulle part, Rembobine, Contre-exemple and the new version of Repère were imagined, written and checked by Claude. Each repository names its authors and what it takes from elsewhere.
