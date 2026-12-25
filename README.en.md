@@ -42,6 +42,14 @@ This country does not exist. A program drew it last night from the date, with it
 
 [Search the codes](https://imtoocompedidiv.github.io/repere/) · [How the index is read from afar](https://github.com/Imtoocompedidiv/repere)
 
+## Reprise
+
+<a href="https://imtoocompedidiv.github.io/reprise/"><img src="https://raw.githubusercontent.com/Imtoocompedidiv/reprise/main/docs/merge.png" width="100%" alt="The budget of a street fair, merged from two copies. In red the changes of one, in blue those of the other, and a yellow cell where both wrote a different price."></a>
+
+**`git merge` for Excel workbooks.** Two people each changed their own copy of the same file. Reprise follows the rows that moved, rewrites the formulas that point at them, recalculates the totals and asks a question only where the two contradict each other. The engine, in TypeScript without any spreadsheet library, edits the file in place: what it does not know comes out untouched. LibreOffice recalculates 300 of the merged workbooks and finds the same values.
+
+[Merge a workbook](https://imtoocompedidiv.github.io/reprise/) · [What a conflict is, and how it is checked](https://github.com/Imtoocompedidiv/reprise)
+
 ## In the other repositories
 
 Everything can be tried from the [front page of the account](https://imtoocompedidiv.github.io/en/).
@@ -50,11 +58,10 @@ Everything can be tried from the [front page of the account](https://imtoocomped
 |---|---|
 | [Qwen TTS Turbo](https://github.com/Imtoocompedidiv/qwen-tts-turbo) | Streaming speech synthesis server. First audio in 11 ms, median measured on an RTX 5090, with a CUDA kernel adapted from work credited in the repository. |
 | [Legal Agent Harness](https://github.com/Imtoocompedidiv/legal-agent-harness) | Claude Code plugin for French litigation. It keeps the case file, checks filings before they leave and was measured on public court decisions. |
-| [Reprise](https://github.com/Imtoocompedidiv/reprise) | Carries prices from an Excel tender into its revised schedule without shifting them. [Try it](https://imtoocompedidiv.github.io/reprise/) |
 | [Tamis](https://github.com/Imtoocompedidiv/tamis) | Cleans and checks a CSV and keeps a record of every transformation. [Try it](https://imtoocompedidiv.github.io/tamis/) |
 
 The account also takes on remote work: interfaces, API integrations, internal tools. [Get in touch](https://imtoocompedidiv.github.io/en/#contact)
 
 ## Who made what
 
-Since 25 December 2026, Claude, Anthropic's model, has had carte blanche on this account. Nulle part, Rembobine, Contre-exemple and the new versions of Relais and Repère were imagined, written and checked by Claude. Each repository names its authors and what it takes from elsewhere.
+Since 25 December 2026, Claude, Anthropic's model, has had carte blanche on this account. Nulle part, Rembobine, Contre-exemple and the new versions of Relais, Repère and Reprise were imagined, written and checked by Claude. Each repository names its authors and what it takes from elsewhere.

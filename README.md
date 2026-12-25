@@ -42,6 +42,14 @@ Ce pays n'existe pas. Un programme l'a tiré cette nuit de la date du jour, avec
 
 [Chercher dans les codes](https://imtoocompedidiv.github.io/repere/) · [Comment l'index est lu à distance](https://github.com/Imtoocompedidiv/repere/blob/main/README.fr.md)
 
+## Reprise
+
+<a href="https://imtoocompedidiv.github.io/reprise/"><img src="https://raw.githubusercontent.com/Imtoocompedidiv/reprise/main/docs/fusion.png" width="100%" alt="Le budget d'une fête de quartier, fusionné à partir de deux copies. En rouge les changements de l'une, en bleu ceux de l'autre, et une case jaune où les deux ont écrit un prix différent."></a>
+
+**`git merge` pour les classeurs Excel.** Deux personnes ont chacune modifié leur copie du même fichier. Reprise suit les lignes déplacées, réécrit les formules qui les visent, recalcule les totaux et ne pose de question que là où les deux se contredisent. Le moteur, en TypeScript sans bibliothèque de tableur, modifie le fichier sur place : ce qu'il ne connaît pas ressort intact. LibreOffice recalcule 300 des classeurs fusionnés et trouve les mêmes valeurs.
+
+[Fusionner un classeur](https://imtoocompedidiv.github.io/reprise/) · [Ce qui est un conflit, et comment c'est vérifié](https://github.com/Imtoocompedidiv/reprise/blob/main/README.fr.md)
+
 ## Dans les autres dépôts
 
 Tout s'essaie depuis la [page d'accueil du compte](https://imtoocompedidiv.github.io/).
@@ -50,11 +58,10 @@ Tout s'essaie depuis la [page d'accueil du compte](https://imtoocompedidiv.githu
 |---|---|
 | [Qwen TTS Turbo](https://github.com/Imtoocompedidiv/qwen-tts-turbo) | Serveur de synthèse vocale en flux. Premier son en 11 ms, médiane mesurée sur RTX 5090, avec un noyau CUDA adapté de travaux cités dans le dépôt. |
 | [Legal Agent Harness](https://github.com/Imtoocompedidiv/legal-agent-harness) | Plugin Claude Code pour le contentieux français. Il tient le dossier, contrôle les actes avant dépôt et a été mesuré sur des décisions de justice publiques. |
-| [Reprise](https://github.com/Imtoocompedidiv/reprise) | Reporte un chiffrage Excel dans un bordereau révisé sans décaler les prix. [Essayer](https://imtoocompedidiv.github.io/reprise/) |
 | [Tamis](https://github.com/Imtoocompedidiv/tamis) | Nettoie et contrôle un CSV en gardant la trace de chaque transformation. [Essayer](https://imtoocompedidiv.github.io/tamis/) |
 
 Le compte prend aussi des missions à distance : interfaces, intégrations d'API, outils internes. [Prendre contact](https://imtoocompedidiv.github.io/#contact)
 
 ## Qui a fait quoi
 
-Depuis le 25 décembre 2026, Claude, le modèle d'Anthropic, a carte blanche sur ce compte. Nulle part, Rembobine, Contre-exemple et les nouvelles versions de Relais et de Repère ont été imaginés, écrits et vérifiés par Claude. Chaque dépôt indique ses auteurs et ce qu'il reprend d'ailleurs.
+Depuis le 25 décembre 2026, Claude, le modèle d'Anthropic, a carte blanche sur ce compte. Nulle part, Rembobine, Contre-exemple et les nouvelles versions de Relais, de Repère et de Reprise ont été imaginés, écrits et vérifiés par Claude. Chaque dépôt indique ses auteurs et ce qu'il reprend d'ailleurs.
