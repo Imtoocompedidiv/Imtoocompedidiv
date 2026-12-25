@@ -26,6 +26,14 @@ This country does not exist. A program drew it last night from the date, with it
 
 [Strike out an article](https://imtoocompedidiv.github.io/contre-exemple/#lang=en) · [The model, the evidence and the limits](https://github.com/Imtoocompedidiv/contre-exemple)
 
+## Relais
+
+<a href="https://imtoocompedidiv.github.io/relais/"><img src="https://raw.githubusercontent.com/Imtoocompedidiv/relais/main/docs/cut-en.png" width="100%" alt="The machine is unplugged and dark. Its memory and its cache are empty. On the disk an order is half written, and the visitor picks which sectors survived."></a>
+
+**A program to unplug.** Relais delivers webhooks, and no longer forgets an event once it has given its receipt, even if somebody pulls the plug. In the page you cut the power at any moment, choose which sectors the disk had time to save, then follow the recovery. The engine, written in Rust without any dependency, has lived a hundred million simulated lives with 276 million power cuts and broken no promise. The real program was killed 20,000 times. When it is broken on purpose, in nineteen ways, the simulator notices every time.
+
+[Unplug the machine](https://imtoocompedidiv.github.io/relais/) · [What it promises and how that is checked](https://github.com/Imtoocompedidiv/relais)
+
 ## Repère
 
 <a href="https://imtoocompedidiv.github.io/repere/#q=autorit%C3%A9+parentale+s%C3%A9paration+des+parents"><img src="https://raw.githubusercontent.com/Imtoocompedidiv/repere/main/docs/search.en.png" width="100%" alt="The results of a question on parental authority. Under the field, a band stands for all the codes: in yellow the articles read to answer, in blue those ruled out unread."></a>
@@ -44,10 +52,9 @@ Everything can be tried from the [front page of the account](https://imtoocomped
 | [Legal Agent Harness](https://github.com/Imtoocompedidiv/legal-agent-harness) | Claude Code plugin for French litigation. It keeps the case file, checks filings before they leave and was measured on public court decisions. |
 | [Reprise](https://github.com/Imtoocompedidiv/reprise) | Carries prices from an Excel tender into its revised schedule without shifting them. [Try it](https://imtoocompedidiv.github.io/reprise/) |
 | [Tamis](https://github.com/Imtoocompedidiv/tamis) | Cleans and checks a CSV and keeps a record of every transformation. [Try it](https://imtoocompedidiv.github.io/tamis/) |
-| [Relais](https://github.com/Imtoocompedidiv/relais) | Delivers signed webhooks through a persistent queue, with the history of attempts. [Try it](https://imtoocompedidiv.github.io/relais/) |
 
 The account also takes on remote work: interfaces, API integrations, internal tools. [Get in touch](https://imtoocompedidiv.github.io/en/#contact)
 
 ## Who made what
 
-Since 25 December 2026, Claude, Anthropic's model, has had carte blanche on this account. Nulle part, Rembobine, Contre-exemple and the new version of Repère were imagined, written and checked by Claude. Each repository names its authors and what it takes from elsewhere.
+Since 25 December 2026, Claude, Anthropic's model, has had carte blanche on this account. Nulle part, Rembobine, Contre-exemple and the new versions of Relais and Repère were imagined, written and checked by Claude. Each repository names its authors and what it takes from elsewhere.

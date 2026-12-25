@@ -26,6 +26,14 @@ Ce pays n'existe pas. Un programme l'a tiré cette nuit de la date du jour, avec
 
 [Barrer un article](https://imtoocompedidiv.github.io/contre-exemple/#lang=fr) · [Le modèle, les preuves et les limites](https://github.com/Imtoocompedidiv/contre-exemple/blob/main/README.fr.md)
 
+## Relais
+
+<a href="https://imtoocompedidiv.github.io/relais/"><img src="https://raw.githubusercontent.com/Imtoocompedidiv/relais/main/docs/cut-fr.png" width="100%" alt="La machine est débranchée et sombre. Sa mémoire et son cache sont vides. Sur le disque, une commande est à moitié écrite, et le visiteur choisit quels secteurs ont survécu."></a>
+
+**Un programme à débrancher.** Relais livre des webhooks, et n'oublie plus un événement une fois qu'il en a donné le reçu, même si quelqu'un arrache la prise. Dans la page, on coupe le courant à n'importe quel instant, on choisit quels secteurs le disque a eu le temps d'enregistrer, puis on suit la reprise. Le moteur, écrit en Rust sans dépendance, a vécu cent millions de vies simulées avec 276 millions de coupures sans rompre une promesse. Le programme réel a été tué 20 000 fois. Quand on le casse exprès, de dix-neuf façons, le simulateur le voit à chaque fois.
+
+[Débrancher la machine](https://imtoocompedidiv.github.io/relais/) · [Ce qu'il promet et comment c'est vérifié](https://github.com/Imtoocompedidiv/relais/blob/main/README.fr.md)
+
 ## Repère
 
 <a href="https://imtoocompedidiv.github.io/repere/#q=autorit%C3%A9+parentale+s%C3%A9paration+des+parents"><img src="https://raw.githubusercontent.com/Imtoocompedidiv/repere/main/docs/search.fr.png" width="100%" alt="Les résultats de « autorité parentale séparation des parents ». Sous le champ, une bande représente tous les codes : en jaune les articles lus pour répondre, en bleu ceux qui ont été écartés sans l'être."></a>
@@ -44,10 +52,9 @@ Tout s'essaie depuis la [page d'accueil du compte](https://imtoocompedidiv.githu
 | [Legal Agent Harness](https://github.com/Imtoocompedidiv/legal-agent-harness) | Plugin Claude Code pour le contentieux français. Il tient le dossier, contrôle les actes avant dépôt et a été mesuré sur des décisions de justice publiques. |
 | [Reprise](https://github.com/Imtoocompedidiv/reprise) | Reporte un chiffrage Excel dans un bordereau révisé sans décaler les prix. [Essayer](https://imtoocompedidiv.github.io/reprise/) |
 | [Tamis](https://github.com/Imtoocompedidiv/tamis) | Nettoie et contrôle un CSV en gardant la trace de chaque transformation. [Essayer](https://imtoocompedidiv.github.io/tamis/) |
-| [Relais](https://github.com/Imtoocompedidiv/relais) | Livre des webhooks signés par une file persistante, avec l'historique des tentatives. [Essayer](https://imtoocompedidiv.github.io/relais/) |
 
 Le compte prend aussi des missions à distance : interfaces, intégrations d'API, outils internes. [Prendre contact](https://imtoocompedidiv.github.io/#contact)
 
 ## Qui a fait quoi
 
-Depuis le 25 décembre 2026, Claude, le modèle d'Anthropic, a carte blanche sur ce compte. Nulle part, Rembobine, Contre-exemple et la nouvelle version de Repère ont été imaginés, écrits et vérifiés par Claude. Chaque dépôt indique ses auteurs et ce qu'il reprend d'ailleurs.
+Depuis le 25 décembre 2026, Claude, le modèle d'Anthropic, a carte blanche sur ce compte. Nulle part, Rembobine, Contre-exemple et les nouvelles versions de Relais et de Repère ont été imaginés, écrits et vérifiés par Claude. Chaque dépôt indique ses auteurs et ce qu'il reprend d'ailleurs.
