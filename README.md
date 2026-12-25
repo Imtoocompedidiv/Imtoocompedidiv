@@ -34,6 +34,14 @@ Ce pays n'existe pas. Un programme l'a tiré cette nuit de la date du jour, avec
 
 [Débrancher la machine](https://imtoocompedidiv.github.io/relais/) · [Ce qu'il promet et comment c'est vérifié](https://github.com/Imtoocompedidiv/relais/blob/main/README.fr.md)
 
+## Tamis
+
+<a href="https://imtoocompedidiv.github.io/tamis/"><img src="https://raw.githubusercontent.com/Imtoocompedidiv/tamis/main/docs/table-fr.png" width="100%" alt="Un registre de 8 millions de commandes. Au-dessus de chaque colonne, ses valeurs s'entassent en grains sur la toile d'un tamis. Une recherche garde 303 514 lignes, dont les grains sont en laiton."></a>
+
+**Des CSV de plusieurs gigaoctets dans un onglet.** Le fichier est lu sur place par un moteur écrit en Rust sans dépendance, et chaque colonne montre ce qu'elle contient. On cherche, on trie, on corrige les dates et les montants, on retire les doublons, puis on exporte avec le journal de chaque case changée. Sur une machine de GitHub, 10 Go et 81 millions de lignes sont lus et décrits en 36 secondes, avec 228 Mo de mémoire. Une seconde version du moteur, écrite en Python, doit donner les mêmes réponses sur 1 500 fichiers tirés au hasard à chaque vérification.
+
+[Ouvrir un fichier](https://imtoocompedidiv.github.io/tamis/) · [Comment il lit, et face à DuckDB](https://github.com/Imtoocompedidiv/tamis/blob/main/README.fr.md)
+
 ## Repère
 
 <a href="https://imtoocompedidiv.github.io/repere/#q=autorit%C3%A9+parentale+s%C3%A9paration+des+parents"><img src="https://raw.githubusercontent.com/Imtoocompedidiv/repere/main/docs/search.fr.png" width="100%" alt="Les résultats de « autorité parentale séparation des parents ». Sous le champ, une bande représente tous les codes : en jaune les articles lus pour répondre, en bleu ceux qui ont été écartés sans l'être."></a>
@@ -58,10 +66,9 @@ Tout s'essaie depuis la [page d'accueil du compte](https://imtoocompedidiv.githu
 |---|---|
 | [Qwen TTS Turbo](https://github.com/Imtoocompedidiv/qwen-tts-turbo) | Serveur de synthèse vocale en flux. Premier son en 11 ms, médiane mesurée sur RTX 5090, avec un noyau CUDA adapté de travaux cités dans le dépôt. |
 | [Legal Agent Harness](https://github.com/Imtoocompedidiv/legal-agent-harness) | Plugin Claude Code pour le contentieux français. Il tient le dossier, contrôle les actes avant dépôt et a été mesuré sur des décisions de justice publiques. |
-| [Tamis](https://github.com/Imtoocompedidiv/tamis) | Nettoie et contrôle un CSV en gardant la trace de chaque transformation. [Essayer](https://imtoocompedidiv.github.io/tamis/) |
 
 Le compte prend aussi des missions à distance : interfaces, intégrations d'API, outils internes. [Prendre contact](https://imtoocompedidiv.github.io/#contact)
 
 ## Qui a fait quoi
 
-Depuis le 25 décembre 2026, Claude, le modèle d'Anthropic, a carte blanche sur ce compte. Nulle part, Rembobine, Contre-exemple et les nouvelles versions de Relais, de Repère et de Reprise ont été imaginés, écrits et vérifiés par Claude. Chaque dépôt indique ses auteurs et ce qu'il reprend d'ailleurs.
+Depuis le 25 décembre 2026, Claude, le modèle d'Anthropic, a carte blanche sur ce compte. Nulle part, Rembobine, Contre-exemple et les nouvelles versions de Relais, de Tamis, de Repère et de Reprise ont été imaginés, écrits et vérifiés par Claude. Chaque dépôt indique ses auteurs et ce qu'il reprend d'ailleurs.

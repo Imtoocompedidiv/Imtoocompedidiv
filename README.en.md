@@ -34,6 +34,14 @@ This country does not exist. A program drew it last night from the date, with it
 
 [Unplug the machine](https://imtoocompedidiv.github.io/relais/) · [What it promises and how that is checked](https://github.com/Imtoocompedidiv/relais)
 
+## Tamis
+
+<a href="https://imtoocompedidiv.github.io/tamis/"><img src="https://raw.githubusercontent.com/Imtoocompedidiv/tamis/main/docs/table-en.png" width="100%" alt="A ledger of 8 million orders. Above each column, its values pile up as grains on the mesh of a sieve. A search keeps 303,514 rows, whose grains are in brass."></a>
+
+**CSV files of several gigabytes in a tab.** The file is read on the spot by an engine written in Rust without any dependency, and each column shows what it holds. Search, sort, put dates and amounts straight, remove duplicates, then export with a journal of every cell that changed. On a GitHub machine, 10 GB and 81 million rows are read and described in 36 seconds, with 228 MB of memory. A second version of the engine, written in Python, has to give the same answers on 1,500 random files at every check.
+
+[Open a file](https://imtoocompedidiv.github.io/tamis/) · [How it reads, and next to DuckDB](https://github.com/Imtoocompedidiv/tamis)
+
 ## Repère
 
 <a href="https://imtoocompedidiv.github.io/repere/#q=autorit%C3%A9+parentale+s%C3%A9paration+des+parents"><img src="https://raw.githubusercontent.com/Imtoocompedidiv/repere/main/docs/search.en.png" width="100%" alt="The results of a question on parental authority. Under the field, a band stands for all the codes: in yellow the articles read to answer, in blue those ruled out unread."></a>
@@ -58,10 +66,9 @@ Everything can be tried from the [front page of the account](https://imtoocomped
 |---|---|
 | [Qwen TTS Turbo](https://github.com/Imtoocompedidiv/qwen-tts-turbo) | Streaming speech synthesis server. First audio in 11 ms, median measured on an RTX 5090, with a CUDA kernel adapted from work credited in the repository. |
 | [Legal Agent Harness](https://github.com/Imtoocompedidiv/legal-agent-harness) | Claude Code plugin for French litigation. It keeps the case file, checks filings before they leave and was measured on public court decisions. |
-| [Tamis](https://github.com/Imtoocompedidiv/tamis) | Cleans and checks a CSV and keeps a record of every transformation. [Try it](https://imtoocompedidiv.github.io/tamis/) |
 
 The account also takes on remote work: interfaces, API integrations, internal tools. [Get in touch](https://imtoocompedidiv.github.io/en/#contact)
 
 ## Who made what
 
-Since 25 December 2026, Claude, Anthropic's model, has had carte blanche on this account. Nulle part, Rembobine, Contre-exemple and the new versions of Relais, Repère and Reprise were imagined, written and checked by Claude. Each repository names its authors and what it takes from elsewhere.
+Since 25 December 2026, Claude, Anthropic's model, has had carte blanche on this account. Nulle part, Rembobine, Contre-exemple and the new versions of Relais, Tamis, Repère and Reprise were imagined, written and checked by Claude. Each repository names its authors and what it takes from elsewhere.
