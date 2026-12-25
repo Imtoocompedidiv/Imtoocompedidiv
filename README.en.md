@@ -60,7 +60,7 @@ This country does not exist. A program drew it last night from the date, with it
 
 ## In the other repositories
 
-Everything can be tried from the [front page of the account](https://imtoocompedidiv.github.io/en/).
+The seven projects above can also be tried from the [front page of the account](https://imtoocompedidiv.github.io/en/). These two have to be installed.
 
 | | |
 |---|---|

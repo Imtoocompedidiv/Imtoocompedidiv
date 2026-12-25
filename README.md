@@ -60,7 +60,7 @@ Ce pays n'existe pas. Un programme l'a tiré cette nuit de la date du jour, avec
 
 ## Dans les autres dépôts
 
-Tout s'essaie depuis la [page d'accueil du compte](https://imtoocompedidiv.github.io/).
+Les sept projets précédents s'essaient aussi depuis la [page d'accueil du compte](https://imtoocompedidiv.github.io/). Ces deux-là s'installent.
 
 | | |
 |---|---|
